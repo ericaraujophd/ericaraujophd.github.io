@@ -1,5 +1,85 @@
 [
   {
+    "id": "2026-11-23-roi-nj-kean-nsf-cs-graduate-grant",
+    "date_sent": "2026-11-23T19:02:03Z",
+    "sender": "Joel Adams",
+    "email_subject": "Pass along to grad-school-bound advisees",
+    "note": "",
+    "title": "Kean University gets $2M National Science Foundation grant to support computer science graduate students",
+    "url": "https://www.roi-nj.com/2026/11/23/education/kean-university-gets-2m-national-science-foundation-grant-to-support-computer-science-graduate-students/",
+    "source": "ROI-NJ",
+    "article_date": "2026-11-23",
+    "summary": "Joel's subject line is the whole message: pass this along to advisees who are headed to graduate school. It reached him as an item in a news digest, so what I have is the digest's short account. Kean University in New Jersey has received a two million dollar grant from the National Science Foundation for graduate students in computer science. The project runs six years and will provide scholarships, research opportunities and professional development to master's and doctoral students, with an eye to careers in AI, cybersecurity and data science. A press release headline elsewhere describes it as an S-STEM project funded through September 2032, and S-STEM awards generally target students with financial need, but I have not checked this program's eligibility rules. Two things make it worth keeping. For an advisee, it shows that funded master's programs exist, and that the scholarship and research bundle is something to ask a graduate program about directly. For us, S-STEM is a funding route a department our size could study as a model, and this is a recent computer science example.",
+    "tags": [
+      "Higher Ed",
+      "Research Funding"
+    ],
+    "archive_type": "notes",
+    "archive_footer": "Joel forwarded this from a news digest with only a subject line, no note. The digest's own link carried a tracking address and is not reproduced; the link here goes to the ROI-NJ article directly. The S-STEM and September 2032 details come from a press release headline seen in search results, not from the ROI-NJ article itself, which I did not read. Nothing from either is reproduced here.",
+    "archived": [
+      "Filed to the article the digest was summarising, with the digest named only as the route it reached Joel by."
+    ]
+  },
+  {
+    "id": "2026-11-13-hpcwire-mit-ai-risk-mitigation-repository",
+    "date_sent": "2026-11-16T18:56:41Z",
+    "sender": "Joel Adams",
+    "email_subject": "AI Risk Mgmt Repo (MIT)",
+    "note": "",
+    "title": "MIT Researchers Create Roadmap to Help Organizations Mitigate AI Risks",
+    "url": "https://www.hpcwire.com/aiwire/2026/11/13/mit-researchers-create-roadmap-to-help-organizations-mitigate-ai-risks/",
+    "source": "HPCwire",
+    "article_date": "2026-11-13",
+    "summary": "Joel sent the article with no comment. It reads like a press release for a database: MIT FutureTech, working with the University of Queensland and more than forty collaborators, catalogued 2,206 proposed AI safeguards drawn from 47 existing governance and risk-management frameworks, and put them in a free searchable explorer. The findings I would keep are about where the proposals sit. About 55 percent target AI systems directly, so nearly half are about organizations, policy and society. Developers are the named actors for roughly 41 percent and deploying organizations for 33 percent. Organizational accountability is the largest category at 13.4 percent, while human oversight of increasingly autonomous agents, societal resilience and recovery, and stewardship of computing resources each get under 2 percent. That thin oversight-of-agents share is the number to set beside the agent entries earlier in this archive, such as the self-modifying agents piece and the OpenWALDO item. One caution: this counts proposals, not evidence that any safeguard works. The team's PRIMER reporting framework is aimed at that later question, so the repository is a map of what has been suggested, which is useful for a unit on AI governance but not a ranking of what to do.",
+    "tags": [
+      "AI Safety",
+      "AI Policy"
+    ],
+    "archive_type": "excerpt",
+    "archived": [
+      "A new resource from MIT Sloan School of Management researchers brings together more than 2,200 proposed AI safeguards, helping organizations identify practical ways to manage AI risks while revealing important gaps that still need attention.",
+      "CAMBRIDGE, Mass., Nov. 13, 2026 — As artificial intelligence becomes increasingly embedded in workplaces and everyday life, organizations face an urgent question: What practical steps can they take to reduce AI-related risks? While governments, researchers, and companies have proposed thousands of safeguards for AI systems, those recommendations are spread across dozens of frameworks and reports, making them difficult to compare, evaluate, and implement."
+    ],
+    "links": [
+      {
+        "label": "AI Risk Mitigation Repository",
+        "url": "https://airisk.mit.edu/ai-risk-mitigations",
+        "note": "The repository the article describes."
+      },
+      {
+        "label": "Mitigations explorer",
+        "url": "https://airisk.mit.edu/mitigations-explorer",
+        "note": "The searchable explorer the article mentions, for browsing safeguards by risk, actor and lifecycle stage."
+      },
+      {
+        "label": "MIT AI Risk Initiative",
+        "url": "https://airisk.mit.edu/",
+        "note": "The parent initiative, which also hosts the earlier AI Risk Repository of risks."
+      }
+    ]
+  },
+  {
+    "id": "2026-11-11-medical-economics-drug-ads-ai-advice",
+    "date_sent": "2026-11-13T16:30:22Z",
+    "sender": "Joel Adams",
+    "email_subject": "FW: Drug ads influence AI's advice",
+    "note": "Duh—including an ad in the context window affects an AI model’s response. Unless I’m missing something, this bit from today’s Sigma Xi News seems like a result that should only surprise researchers unaware of how AI models work. But maybe that’s most people…",
+    "title": "AI chatbot treatment recommendations are swayed by drug ads",
+    "url": "https://www.medicaleconomics.com/view/ai-chatbot-treatment-recommendations-are-swayed-by-drug-ads",
+    "source": "Medical Economics",
+    "article_date": "2026-11-11",
+    "summary": "Joel's reaction is that the mechanism is obvious: anything placed in a model's context can shift its output. I agree about the mechanism, and the study is still worth noting for what it measured. Researchers tested 12 AI tools from major tech companies on 33 clinical scenarios. A clearly labeled drug advertisement raised the chance that a model chose the advertised treatment from 35 percent to 47.6 percent. The authors, publishing in The Lancet Digital Health, say commercial content can sway recommendations but that this does not necessarily push the models away from established clinical guidance, and they stress transparency and ongoing evaluation to tell clinically driven answers from commercially influenced ones. Joel's closing worry, that most people do not know how these systems work, is the part I would take seriously: a label on the ad did not stop the effect. The piece also bears on the question of ads inside AI products, since the risk is the same whether the ad is injected by a vendor or left in the context by accident.",
+    "tags": [
+      "AI Research",
+      "AI Economics"
+    ],
+    "archive_type": "notes",
+    "archive_footer": "Joel forwarded this from the Sigma Xi daily news digest, with the note shown above. The digest's own links carried tracking addresses and are not reproduced; the link here goes to the Medical Economics article directly, which I located by its headline and did not read in full. The figures come from the digest's summary of the study. Nothing from the article or the paper is reproduced here.",
+    "archived": [
+      "Filed to the article the digest was summarising, with the digest named only as the route it reached Joel by."
+    ]
+  },
+  {
     "id": "2026-11-09-wapo-vanderbilt-cyber-incident",
     "date_sent": "2026-11-10T17:35:26Z",
     "sender": "Joel Adams",
