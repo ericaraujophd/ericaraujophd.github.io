@@ -43,7 +43,7 @@ cv:
       area: Computer Science
       degree: B.Sc.
       start_date: 2003-03
-      end_date: 2006-12
+      end_date: 2007-03
       location: Viçosa, Brazil
     experience:
     - company: Calvin University
@@ -76,10 +76,10 @@ cv:
       location: Minas Gerais Brazil
       highlights:
       - Computer Science Department Universidade Federal de Lavras
-    - company: Gammon Presbyterian Faculty
+    - company: Faculdade Presbiteriana Gammon
       position: Professor
-      start_date: 2010-01
-      end_date: 2011-01
+      start_date: 2010-02
+      end_date: 2011-03
       location: Minas Gerais Brazil
       highlights:
       - Professor and Coordinator of the Information Systems course
@@ -1136,15 +1136,3 @@ cv:
     - '**Programming:** Proficient with Python, C++, Netlogo, and Git; good understanding
       of Web development.'
     - '**Languages:** English (fluent), Portuguese (native), Dutch (basic).'
-
-# Colors chosen by Eric on Nov 15, 2026: a calmer slate blue for the name,
-# headline, links and section titles, and soft charcoal for the body text.
-design:
-  theme: classic
-  colors:
-    body: rgb(46, 52, 64)
-    name: rgb(62, 92, 118)
-    headline: rgb(62, 92, 118)
-    connections: rgb(62, 92, 118)
-    section_titles: rgb(62, 92, 118)
-    links: rgb(62, 92, 118)
