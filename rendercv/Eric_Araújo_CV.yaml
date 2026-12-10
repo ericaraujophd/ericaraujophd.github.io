@@ -869,6 +869,13 @@ cv:
       summary: B.S. - What Is AI Saying about Junia?
       highlights:
       - Senior Project
+    - name: Gabby Odhiambo
+      location: Calvin University
+      date: Spring 2027 - Fall 2027
+      summary: 'B.S. - LLM-Driven Agents in Agent-Based Models: Comparing Generative
+        and Rule-Based Polarization Dynamics in Kenya'
+      highlights:
+      - Senior Project
     - name: David Quinn
       location: Calvin University
       date: Summer 2026
@@ -1075,8 +1082,9 @@ cv:
       - McGregor Undergraduate Research Fellowship
     - name: Caleb Ausema
       location: Calvin University
-      date: Spring 2026 - Fall 2026
-      summary: B.S. - Agent-Based Modeling for Archaeology
+      date: Spring 2026 - present
+      summary: 'B.S. - Agent-Based Models of the Material Record: Medieval Pilgrim
+        Badges in England'
       highlights:
       - Senior Project
     - name: Martin Liu

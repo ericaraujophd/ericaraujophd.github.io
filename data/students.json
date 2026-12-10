@@ -68,6 +68,25 @@
     }
   },
   {
+    "id": "senior-odhiambo-2027",
+    "names": [
+      "Gabby Odhiambo"
+    ],
+    "degree": "B.S.",
+    "institution": "Calvin University",
+    "project": "LLM-Driven Agents in Agent-Based Models: Comparing Generative and Rule-Based Polarization Dynamics in Kenya",
+    "start": "Spring 2027",
+    "end": "Fall 2027",
+    "outcomes": [
+      "Senior Project"
+    ],
+    "doi": null,
+    "visible_cv": true,
+    "visible_web": true,
+    "news": false,
+    "document_path": null
+  },
+  {
     "id": "hoogeboom-quinn-2026",
     "names": [
       "David Quinn"
@@ -746,9 +765,9 @@
     ],
     "degree": "B.S.",
     "institution": "Calvin University",
-    "project": "Agent-Based Modeling for Archaeology",
+    "project": "Agent-Based Models of the Material Record: Medieval Pilgrim Badges in England",
     "start": "Spring 2026",
-    "end": "Fall 2026",
+    "end": "present",
     "outcomes": [
       "Senior Project"
     ],
