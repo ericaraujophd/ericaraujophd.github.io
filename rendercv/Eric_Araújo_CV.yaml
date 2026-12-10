@@ -75,14 +75,48 @@ cv:
       end_date: 2024-06
       location: Minas Gerais Brazil
       highlights:
-      - Computer Science Department Universidade Federal de Lavras
+      - Computer Science Department, Universidade Federal de Lavras
+      - 'Courses taught in the Computer Science, Information Systems and Automation
+        and Control Engineering programs, some also at the master''s level: Digital
+        Circuits, Artificial Intelligence, Introduction to Agent-based Models, Research
+        Methodology, Advanced Studies in Data Mining'
+      - Academic Coordinator of the Master's Program in Computer Science (Aug 2021
+        – Mar 2023); Vice-Head of the Computer Science Department (Jul 2020 – Aug
+        2021); Coordinator of the Alumni Office, Extension and Culture Office (Dec
+        2021 – Mar 2023)
     - company: Faculdade Presbiteriana Gammon
       position: Professor
       start_date: 2010-02
       end_date: 2011-03
-      location: Minas Gerais Brazil
+      location: Lavras, Minas Gerais, Brazil
       highlights:
-      - Professor and Coordinator of the Information Systems course
+      - 'Lecturer in the Information Systems program: Artificial Intelligence, Algorithms
+        and Data Structures, Topics on Computer Networks, Programming Laboratory'
+      - Academic Coordinator of the Information Systems undergraduate program (Feb
+        2010 – Mar 2011)
+    - company: Sociedade Técnica Educacional de Minas Gerais
+      position: Assistant Professor
+      start_date: 2009-08
+      end_date: 2009-12
+      location: Belo Horizonte, Minas Gerais, Brazil
+      highlights:
+      - Lectured Artificial Intelligence and Operations Research
+    - company: Colégio Presbiteriano de Belo Horizonte
+      position: Informatics Teacher
+      start_date: 2008-06
+      end_date: 2008-12
+      location: Belo Horizonte, Minas Gerais, Brazil
+      highlights:
+      - Taught introductory computing to children aged 5 to 10 using Linux-based educational
+        software
+    - company: Centro Universitário UNA
+      position: Assistant Professor
+      start_date: 2007-08
+      end_date: 2009-07
+      location: Belo Horizonte, Minas Gerais, Brazil
+      highlights:
+      - Lectured Computer Architecture, Systems Interoperability, Computer Security
+        and High Availability Systems
     books:
     - title: 'Revisiting AI Ethics: A Practice-Grounded Approach to Development, Application,
         and Policy Making'
