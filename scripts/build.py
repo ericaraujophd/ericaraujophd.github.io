@@ -69,7 +69,7 @@ def render_cv():
             "  table — every section must use a real rendercv entry type\n"
             "  (NormalEntry, EducationEntry, PublicationEntry, ...). Custom keys\n"
             "  are silently dropped and trip 'This field is required!' errors.\n"
-            "  Needs rendercv 2.7 on Python >= 3.12 (see rendercv/requirements.txt)."
+            "  Needs rendercv 2.8 on Python >= 3.12 (see rendercv/requirements.txt)."
         )
 
     # A zero exit code is not enough: confirm a PDF was actually (re)written.

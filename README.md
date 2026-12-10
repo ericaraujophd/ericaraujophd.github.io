@@ -151,10 +151,10 @@ The CV pipeline is the repo's only Python dependency; the site is pure npm.
 ```bash
 python3 -m venv .venv-cv
 .venv-cv/bin/pip install -r rendercv/requirements.txt
-.venv-cv/bin/rendercv --version        # expect: RenderCV v2.7
+.venv-cv/bin/rendercv --version        # expect: RenderCV v2.8
 ```
 
-rendercv 2.7 needs Python 3.12 or newer — it will not install on 3.11 or below.
+rendercv 2.8 needs Python 3.12 or newer — it will not install on 3.11 or below.
 Homebrew's 3.14 works. Note that bare `python3` is Homebrew's system Python and
 will refuse to install into itself (PEP 668 `externally-managed-environment`);
 always go through `.venv-cv/bin/` or activate the venv first.
