@@ -87,6 +87,25 @@
     "document_path": null
   },
   {
+    "id": "senior-rogan-2027",
+    "names": [
+      "Joshua Rogan"
+    ],
+    "degree": "B.S.",
+    "institution": "Calvin University",
+    "project": "From Rules to Language Models: An Event- and Interest-Driven Agent-Based Model of Refugee Integration",
+    "start": "Spring 2027",
+    "end": "Fall 2027",
+    "outcomes": [
+      "Senior Project"
+    ],
+    "doi": null,
+    "visible_cv": true,
+    "visible_web": true,
+    "news": false,
+    "document_path": null
+  },
+  {
     "id": "hoogeboom-quinn-2026",
     "names": [
       "David Quinn"
